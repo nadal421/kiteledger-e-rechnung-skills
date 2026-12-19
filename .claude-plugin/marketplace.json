@@ -1,0 +1,17 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "kiteledger",
+  "description": "Free Claude skills for German e-invoicing by KiteLedger.",
+  "owner": {
+    "name": "KiteLedger",
+    "url": "https://kiteledger.de"
+  },
+  "plugins": [
+    {
+      "name": "e-rechnung",
+      "description": "Obligation check, ZUGFeRD vs. XRechnung, mandatory invoice fields, Leitweg-ID validation and reading received e-invoices.",
+      "source": "./",
+      "category": "productivity"
+    }
+  ]
+}

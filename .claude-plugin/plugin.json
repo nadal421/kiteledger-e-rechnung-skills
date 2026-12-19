@@ -1,0 +1,12 @@
+{
+  "name": "e-rechnung",
+  "version": "1.0.0",
+  "description": "Free skills for German e-invoicing: obligation check, ZUGFeRD vs. XRechnung, mandatory invoice fields, Leitweg-ID validation and reading received e-invoices. By KiteLedger.",
+  "author": {
+    "name": "KiteLedger",
+    "url": "https://kiteledger.de"
+  },
+  "homepage": "https://kiteledger.de/?utm_source=github&utm_medium=plugin&utm_campaign=e-rechnung-skills",
+  "license": "MIT",
+  "keywords": ["e-rechnung", "xrechnung", "zugferd", "e-invoice", "germany", "en16931", "leitweg-id"]
+}
